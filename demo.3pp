@@ -1,0 +1,53 @@
+launch
+  shout "3++ demo starting!"
+  
+  ## Math and Variables
+  set a = 10
+  set b = 20
+  mega a + b
+  
+  ## Lists
+  list my_list
+  push 1 to my_list
+  push 2 to my_list
+  push 3 to my_list
+  size of my_list -> sz
+  show "List size is:"
+  display sz
+  
+  ## Loops
+  show "Counting to 3:"
+  loop for x in my_list
+    display x
+  end
+  
+  ## Logic
+  set score = 85
+  when score is 100
+    shout "perfect!"
+  also when score is 85
+    show "Great job!"
+  otherwise
+    show "Keep trying!"
+  end
+  
+  ## Functions
+  make greet
+    show "Hello from a function!"
+    show "The argument was:"
+    display arg
+    give back "done"
+  finish
+  
+  send "Trae" to greet
+  show "Function result:"
+  display result
+  
+  ## Special Powers
+  remember score
+  recall score
+  show "Recalled score:"
+  display score
+  
+  shout "all tests passed!"
+done

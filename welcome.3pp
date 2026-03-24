@@ -1,0 +1,5 @@
+launch
+    set x 100
+    set y 1000
+    mega x + y
+done

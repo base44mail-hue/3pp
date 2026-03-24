@@ -1,0 +1,6 @@
+launch
+  import "mylib"
+  show "Imported library successfully!"
+  go lib_greet
+  shout "done with import test!"
+done
